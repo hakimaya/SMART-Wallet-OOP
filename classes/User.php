@@ -35,5 +35,9 @@ class User{
     {
         return $this->createdAt;
     }
+    public function verifyPassword(string $password):bool
+    {
+        return password_verify($password, $this->passwordHash);
+    }
 }
 ?>
