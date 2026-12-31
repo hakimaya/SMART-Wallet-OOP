@@ -14,5 +14,26 @@ class User{
         $this->passwordHash = $passwordHash;
         $this->createdAt = $createdAt; 
     }
+
+    public function getId() : ?int
+    {
+        return $this->id;
+    }
+    public function getFullName() : string
+    {
+        return $this->fullName;
+    }
+    public function getEmail() :string
+    {
+        return $this->email;
+    }
+    public function getPasswordHash():string
+    {
+        return $this->passwordHash;
+    }
+    public function getCreatedAt():string
+    {
+        return $this->createdAt;
+    }
 }
 ?>
